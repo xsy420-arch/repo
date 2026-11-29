@@ -26,9 +26,9 @@
       "revision": "051d2ec0b66eea37554fa752241f8a1f2c010ae5"
     },
     "blockbench": {
-      "version": "5.2.2",
-      "gitref": "refs/tags/v5.2.2",
-      "revision": "c9ace42ef1b770bdadfe656729c7833b8feb37d2"
+      "version": "5.2.3",
+      "gitref": "refs/tags/v5.2.3",
+      "revision": "0602f263ae3b9b0377b2614e7d86a29dbe0e8ee6"
     },
     "cherry-studio-bin": {
       "version": "2.0.6",
