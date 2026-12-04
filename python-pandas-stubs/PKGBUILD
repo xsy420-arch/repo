@@ -2,7 +2,7 @@
 # Contributor: Achmad Fathoni<fathoni.id(at)gmail.com>
 pkgname=python-pandas-stubs
 _pkgname=pandas-stubs
-pkgver=3.1.0.261029
+pkgver=3.1.2.261202
 pkgrel=1
 pkgdesc="Type annotations for Pandas"
 arch=('any')
@@ -10,7 +10,7 @@ url="https://github.com/pandas-dev/pandas-stubs"
 license=('MIT')
 makedepends=(python-build python-installer python-wheel python-poetry)
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('6294c17180762da777f898e9a21213c5c4ebfdceecc074d09bd2cd2df39f92f1')
+sha256sums=('16bc3d89c1fe7b02994a29ce8a763396995d8087a660cb8e6f53c90bbc1a6066')
 
 build() {
     cd $srcdir/$_pkgname-$pkgver

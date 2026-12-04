@@ -1,6 +1,6 @@
 pkgbase = python-pandas-stubs
 	pkgdesc = Type annotations for Pandas
-	pkgver = 3.1.0.261029
+	pkgver = 3.1.2.261202
 	pkgrel = 1
 	url = https://github.com/pandas-dev/pandas-stubs
 	arch = any
@@ -9,7 +9,7 @@ pkgbase = python-pandas-stubs
 	makedepends = python-installer
 	makedepends = python-wheel
 	makedepends = python-poetry
-	source = python-pandas-stubs-3.1.0.261029.tar.gz::https://github.com/pandas-dev/pandas-stubs/archive/v3.1.0.261029.tar.gz
-	sha256sums = 6294c17180762da777f898e9a21213c5c4ebfdceecc074d09bd2cd2df39f92f1
+	source = python-pandas-stubs-3.1.2.261202.tar.gz::https://github.com/pandas-dev/pandas-stubs/archive/v3.1.2.261202.tar.gz
+	sha256sums = 16bc3d89c1fe7b02994a29ce8a763396995d8087a660cb8e6f53c90bbc1a6066
 
 pkgname = python-pandas-stubs
