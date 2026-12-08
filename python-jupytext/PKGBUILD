@@ -2,7 +2,7 @@
 
 _pkgname=jupytext
 pkgname=python-$_pkgname
-pkgver=1.19.7
+pkgver=1.19.8
 pkgrel=1
 pkgdesc="Jupyter notebooks as Markdown documents, Julia, Python or R scripts"
 url="https://github.com/mwouts/jupytext"
@@ -33,7 +33,7 @@ optdepends=(
 license=('MIT')
 arch=('any')
 source=("$_pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('6dc444082a847313fa45ee93a27ca5022685d25a062e5ccc078a46794058184f')
+sha256sums=('6ed51dce15151b400b7129aa08d5ae1c2ccf2fd47b07481c6ed3bfd3a24e5971')
 
 build() {
     cd $_pkgname-$pkgver

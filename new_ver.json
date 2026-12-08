@@ -148,9 +148,9 @@
       "revision": "9e59b34480398d9b585572477ea840508a12ac27"
     },
     "python-jupytext": {
-      "version": "1.19.7",
-      "gitref": "refs/tags/v1.19.7",
-      "revision": "15b692e0e3890bc0b1f5e2403cedeb27c5b3cfe4"
+      "version": "1.19.8",
+      "gitref": "refs/tags/v1.19.8",
+      "revision": "a85f8545b6b2cf7fad36ed72340b1edd2a0d7233"
     },
     "python-moviepy": {
       "version": "2.2.1",
