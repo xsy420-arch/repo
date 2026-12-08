@@ -21,9 +21,9 @@
       "revision": "35326539120d55dbdff456c306c55b615dccd016"
     },
     "bilibili": {
-      "version": "1.21.0-1",
-      "gitref": "refs/tags/v1.21.0-1",
-      "revision": "051d2ec0b66eea37554fa752241f8a1f2c010ae5"
+      "version": "1.21.0-2",
+      "gitref": "refs/tags/v1.21.0-2",
+      "revision": "61aa4fabcd7bfa37fade17660c917299c90f936a"
     },
     "blockbench": {
       "version": "5.2.3",
