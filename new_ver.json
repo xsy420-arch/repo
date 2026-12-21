@@ -235,9 +235,9 @@
       "url": "https://crates.io/crates/xwin/0.10.0"
     },
     "yay": {
-      "version": "13.1.0",
-      "gitref": "refs/tags/v13.1.0",
-      "revision": "0938a75e98e63648ebf6e22ece6b4a30ec11a907"
+      "version": "13.1.1",
+      "gitref": "refs/tags/v13.1.1",
+      "revision": "99b95e6445e94b003124b6a2bb1f53a04479005c"
     }
   }
 }
