@@ -2,9 +2,9 @@
   "version": 2,
   "data": {
     "asdf-vm": {
-      "version": "0.20.2",
-      "gitref": "refs/tags/v0.20.2",
-      "revision": "cb72590e9f9691b6e651aecfe4b0c9334adff41b"
+      "version": "0.20.3",
+      "gitref": "refs/tags/v0.20.3",
+      "revision": "896b70eeb4b1650c390e3a1c76c429bf2075e6f9"
     },
     "auth": {
       "version": "0.3.5",
