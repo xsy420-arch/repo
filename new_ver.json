@@ -109,9 +109,9 @@
       "version": "17.3.10"
     },
     "pacfiles": {
-      "version": "0.3.1",
-      "gitref": "refs/tags/v0.3.1",
-      "revision": "e1b46f5808c531857c81dcb0abac23e7706a0075"
+      "version": "0.3.3",
+      "gitref": "refs/tags/v0.3.3",
+      "revision": "48ae0078032d36cea06e5f315baaf6f25c776480"
     },
     "python-aenum": {
       "version": "3.1.17",
