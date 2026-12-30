@@ -6,7 +6,7 @@
 
 pkgname=('mysql' 'libmysqlclient' 'mysql-clients')
 pkgbase=mysql
-pkgver=26.10.0
+pkgver=26.10.0.1
 pkgrel=1
 pkgdesc="Fast SQL database server, community edition"
 arch=('x86_64')
@@ -15,14 +15,14 @@ makedepends=('openssl' 'zlib' 'cmake' 'systemd-tools' 'systemd-libs' 'libaio'
     'libfido2' 're2' 'rapidjson')
 license=('GPL-2.0-only')
 url="https://www.mysql.com/products/community/"
-source=("https://cdn.mysql.com/Downloads/MySQL-${pkgver%.*}/${pkgbase}-${pkgver}.tar.gz"{,.asc}
+source=("https://cdn.mysql.com/Downloads/MySQL-$(echo "$pkgver" | cut -d. -f1-2)/${pkgbase}-${pkgver}.tar.gz"{,.asc}
     "my-default.cnf"
     "mysql-ld.so.conf"
     "mysql.sysconfig"
     "mysqld_service.patch"
     "systemd-tmpfiles.patch"
     "systemd-sysusers.conf")
-sha256sums=('984507622ddfa4d84ad23fc56ec5b5f18f4fda328af5a23e5f5b1a062301ea2c'
+sha256sums=('3d91f6b127ffd2fbd04794c1a11a364a4c73f89c8c44d1e2a07f5661a1b7a46a'
             'SKIP'
             '4dcfb343be20f5d70dff2bc6cac5c38c52c9fe80bd0383c4e8c52fc4c0dff6da'
             'e1c23fa0971a13d998f2790379b68c475438d05b6d6f2691b99051dbf497567f'
@@ -163,12 +163,19 @@ package_mysql() {
     # provided by libmysqlclient
     shared_lib_major_version=$(awk -F\" '/SHARED_LIB_MAJOR_VERSION/ {print $2}' "$srcdir/$pkgname-$pkgver/cmake/mysql_version.cmake")
     shared_lib_minor_version=$(awk -F\" '/SHARED_LIB_MINOR_VERSION/ {print $2}' "$srcdir/$pkgname-$pkgver/cmake/mysql_version.cmake")
+    shared_lib_patch_version=$(awk -F= '/MYSQL_VERSION_PATCH/ {print $2}' "$srcdir/$pkgname-$pkgver/MYSQL_VERSION")
     rm "${pkgdir}/usr/bin/mysql_config"
     rm "${pkgdir}/usr/lib/libmysqlclient.a"
     rm "${pkgdir}/usr/lib/libmysqlclient.so"
     rm "${pkgdir}/usr/lib/libmysqlclient.so.${shared_lib_major_version}"
-    rm "${pkgdir}/usr/lib/libmysqlclient.so.${shared_lib_major_version}.${shared_lib_minor_version}.${pkgver##*.}"
+    rm "${pkgdir}/usr/lib/libmysqlclient.so.${shared_lib_major_version}.${shared_lib_minor_version}.${shared_lib_patch_version}"
     rm "${pkgdir}/usr/lib/libmysqlservices.a"
+    rm "${pkgdir}/usr/lib/mysql/plugin/authentication_kerberos_client.so"
+    rm "${pkgdir}/usr/lib/mysql/plugin/authentication_ldap_sasl_client.so"
+    rm "${pkgdir}/usr/lib/mysql/plugin/authentication_oci_client.so"
+    rm "${pkgdir}/usr/lib/mysql/plugin/authentication_openid_connect_client.so"
+    rm "${pkgdir}/usr/lib/mysql/plugin/authentication_webauthn_client.so"
+    rm "${pkgdir}/usr/lib/mysql/plugin/mysql_native_password.so"
     rm "${pkgdir}/usr/lib/pkgconfig/mysqlclient.pc"
     rmdir "${pkgdir}/usr/lib/pkgconfig"
     rm -r "${pkgdir}/usr/include"
