@@ -1,6 +1,6 @@
 pkgbase = bilibili
 	pkgdesc = Linux version based on Beilai official client porting supports roaming.(Use system-wide electron).基于哔哩哔哩官方客户端移植的Linux版本,支持漫游
-	pkgver = 1.21.0_2
+	pkgver = 1.21.2_2
 	pkgrel = 1
 	url = https://github.com/msojocs/bilibili-linux
 	arch = x86_64
@@ -21,9 +21,9 @@ pkgbase = bilibili
 	depends = xclip
 	provides = bilibili
 	conflicts = bilibili
-	source = bilibili::git+https://github.com/msojocs/bilibili-linux#tag=v1.21.0-2
+	source = bilibili::git+https://github.com/msojocs/bilibili-linux#tag=v1.21.2-2
 	source = bilibili.sh
-	sha256sums = 60eb62494c90daf73ba58b49ef3a83c52560d89043bc1f03890a975625405562
+	sha256sums = 58c445d4167be782f2f42686a758c323852cc07fb47607298345f45dbf74e106
 	sha256sums = ab5bdd2052dfa19b87a3a25a3e5c44f3d56053337731cadda85a14f4929e22c6
 
 pkgname = bilibili
